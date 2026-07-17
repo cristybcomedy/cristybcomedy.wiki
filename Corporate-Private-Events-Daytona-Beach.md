@@ -1,3 +1,3 @@
-Looking for the Best Famous Headliners Daytona Beach has to offer? Cristy B Comedy brings nationally recognized comedians and top entertainment to the stage, delivering unforgettable live performances for every comedy fan.
+Cristy B Comedy offers exceptional Corporate Private Events in Daytona Beach, delivering unforgettable entertainment for business gatherings, holiday parties, team celebrations, and client appreciation events.
 For more information please visit:
-[https://blackcat360.com/listing/united-states-miscellaneous-cristy-b-comedy/](https://blackcat360.com/listing/united-states-miscellaneous-cristy-b-comedy/)
+[https://www.thetoptens.com/m/cristybcomedy/](https://www.thetoptens.com/m/cristybcomedy/)
